@@ -15,6 +15,7 @@ public class LongestCommonPrefix {
 		if (strs == null || strs.length == 0) {
 			return "";
 		}
+		
 		Arrays.sort(strs);
 
 		String first = strs[0];
